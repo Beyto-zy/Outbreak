@@ -1,0 +1,11 @@
+# GroupId
+R:Ankara/Cankaya/B12/F3
+R:Ankara/Cankaya/B12/F4
+R:Ankara/Cankaya/B7/F1
+R:Ankara/Kecioren/B2/F5
+W:Ankatek/RnD/Alpha
+W:Ankatek/RnD/Beta
+W:Ankatek/Sales/Field
+S:Hacettepe/Engineering/CS1A
+S:Hacettepe/Engineering/CS2B
+S:Hacettepe/Medicine/MED1

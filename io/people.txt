@@ -1,0 +1,11 @@
+# ID Name Residence Work School
+0 Ada R:Ankara/Cankaya/B12/F3 W:Ankatek/RnD/Alpha -
+1 Baran R:Ankara/Cankaya/B12/F3 - S:Hacettepe/Engineering/CS1A
+2 Cem R:Ankara/Cankaya/B12/F3 - S:Hacettepe/Engineering/CS1A
+3 Deniz R:Ankara/Cankaya/B12/F4 W:Ankatek/RnD/Alpha -
+4 Ece R:Ankara/Cankaya/B12/F4 - S:Hacettepe/Engineering/CS2B
+5 Fatma R:Ankara/Cankaya/B7/F1 W:Ankatek/RnD/Beta -
+6 Gokay R:Ankara/Cankaya/B7/F1 - S:Hacettepe/Medicine/MED1
+7 Hakan R:Ankara/Kecioren/B2/F5 W:Ankatek/Sales/Field -
+8 Irmak R:Ankara/Kecioren/B2/F5 - S:Hacettepe/Engineering/CS1A
+9 Jale R:Ankara/Kecioren/B2/F5 W:Ankatek/RnD/Beta -

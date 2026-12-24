@@ -1,0 +1,30 @@
+Ada infected on day 0.
+Irmak infected on day 0.
+Risk of Baran: 12 [R:8 W:0 S:4]
+Risk of Deniz: 8 [R:3 W:5 S:0]
+Risk of Jale: 10 [R:8 W:2 S:0]
+Top 10: Baran:12 Cem:12 Jale:10 Hakan:9 Deniz:8 Ece:4 Fatma:3 Gokay:1
+Rank of Gokay: 8
+Quarantining R:Ankara/Cankaya/B12 would reduce total risk by 27.
+Quarantining R:Ankara/Kecioren/B2/F5 would reduce total risk by 12.
+Quarantined group R:Ankara/Cankaya/B12.
+R:Ankara/Cankaya/B12 is already quarantined.
+Top 10: Baran:8 Cem:8 Hakan:8 Jale:8
+Day 1: recovered [] infected [] quarantined [] lifted []
+Top 10: Baran:8 Cem:8 Hakan:8 Jale:8
+Isolated: Baran
+Quarantined group R:Ankara/Kecioren/B2/F5.
+Risk of Jale: 8 [R:8 W:0 S:0]
+Gokay cannot move into R:Ankara/Kecioren/B2/F5 (quarantined).
+Jale cannot leave R:Ankara/Kecioren/B2/F5 (quarantined).
+Gokay moved to W:Ankatek/Sales/Field.
+Fatma infected on day 1.
+Gokay infected on day 1.
+Baran released.
+Risk of Baran: 8 [R:8 W:0 S:0]
+Top 10: Baran:8 Cem:8 Hakan:8 Jale:8
+Kth 2: Cem:8
+Rank of Ece: none
+Day 2: recovered [] infected [] quarantined [R:Ankara/Cankaya/B7/F1 R:Ankara/Cankaya/B7 R:Ankara/Cankaya R:Ankara/Kecioren/B2 R:Ankara/Kecioren S:Hacettepe/Medicine/MED1 S:Hacettepe/Medicine] lifted []
+Lifted R:Ankara/Kecioren/B2/F5.
+Top 5: Baran:8 Cem:8 Hakan:8 Jale:8

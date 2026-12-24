@@ -1,0 +1,43 @@
+R:Ankara count=10 inf=4 freeInf=0
+  Cankaya count=7 inf=3 freeInf=0 QUARANTINED
+    B12 count=5 inf=1 freeInf=0 QUARANTINED (manual)
+      F3 count=3 inf=1 freeInf=0 quarInf=1
+        #0 Ada INFECTED HOME
+        #1 Baran SUSCEPTIBLE HOME
+        #2 Cem SUSCEPTIBLE HOME
+      F4 count=2 inf=0 freeInf=0 quarInf=0
+        #3 Deniz SUSCEPTIBLE HOME
+        #4 Ece SUSCEPTIBLE HOME
+    B7 count=2 inf=2 freeInf=0 QUARANTINED
+      F1 count=2 inf=2 freeInf=0 quarInf=2 QUARANTINED
+        #5 Fatma INFECTED HOME
+        #6 Gokay INFECTED HOME
+  Kecioren count=3 inf=1 freeInf=0 QUARANTINED
+    B2 count=3 inf=1 freeInf=0 QUARANTINED
+      F5 count=3 inf=1 freeInf=0 quarInf=1
+        #7 Hakan SUSCEPTIBLE HOME
+        #8 Irmak INFECTED HOME
+        #9 Jale SUSCEPTIBLE HOME
+W:Ankatek count=6 inf=3 freeInf=0
+  RnD count=4 inf=2 freeInf=0
+    Alpha count=2 inf=1 freeInf=0
+      #0 Ada INFECTED HOME
+      #3 Deniz SUSCEPTIBLE HOME
+    Beta count=2 inf=1 freeInf=0
+      #5 Fatma INFECTED HOME
+      #9 Jale SUSCEPTIBLE HOME
+  Sales count=2 inf=1 freeInf=0
+    Field count=2 inf=1 freeInf=0
+      #6 Gokay INFECTED HOME
+      #7 Hakan SUSCEPTIBLE HOME
+S:Hacettepe count=5 inf=2 freeInf=0
+  Engineering count=4 inf=1 freeInf=0
+    CS1A count=3 inf=1 freeInf=0
+      #1 Baran SUSCEPTIBLE HOME
+      #2 Cem SUSCEPTIBLE HOME
+      #8 Irmak INFECTED HOME
+    CS2B count=1 inf=0 freeInf=0
+      #4 Ece SUSCEPTIBLE HOME
+  Medicine count=1 inf=1 freeInf=0 QUARANTINED
+    MED1 count=1 inf=1 freeInf=0 QUARANTINED
+      #6 Gokay INFECTED HOME

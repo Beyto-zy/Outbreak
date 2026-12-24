@@ -1,0 +1,17 @@
+# Submissions & handouts
+*.zip
+CMP203_Fall_2026_Programming_Assignment_3.pdf
+
+# Build directories & binaries
+bin/
+obj/
+build/
+cmake-build-*/
+*.o
+*.exe
+outbreak
+
+# Generated simulation outputs
+io/log.txt
+io/current_network.txt
+io/current_triage.txt
